@@ -1,0 +1,4 @@
+qsharp==1.30.0
+pytest==9.1.1
+numpy==2.3.1
+matplotlib==3.10.3
